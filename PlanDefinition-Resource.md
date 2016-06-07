@@ -1,6 +1,6 @@
 # Goals
 
-Define a resource that can support description of a broad range of "clinical workflow enabling" assets including: OrderSet, Protocol, Guideline, Pathway, OrderTemplate, CarePlanModel
+Define a resource that can support description of a broad range of "clinical workflow enabling" assets including: Order Set, Protocol, Guideline, Pathway, Order Template, Care Plan Model
 
 * Initial focus is on OrderSet (the description of a point-in-time application of a group of related activities) and Protocol (the description of an application of a group of related activities over some period of time)
 * Related to Documentation Template, Library, Decision Support Rule, Group, Questionnaire
